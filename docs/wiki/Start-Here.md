@@ -25,3 +25,8 @@ It now contains a **6-Layer Learning Path** index near the top that groups tools
 - [Network Capture Mission](Network-Capture-Mission.md)
 
 These stubs are short starting points that point into the Book for tools and ask you to document what you did.
+
+## Companion Reference Library
+The Book of Secret Knowledge contains a 6-Layer Learning Path index that groups tools by layer.
+Private academy drafts (missions and modules) live in the n-socnet source repositories and are candidate material only.
+
