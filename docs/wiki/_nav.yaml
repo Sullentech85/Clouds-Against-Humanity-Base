@@ -308,4 +308,32 @@ goals:
   - {who: "Privacy and anonymity", page: Privacy-Security-and-Anonymity-Three-Different-Things-and-Why-There-Is-No-Silver-Bullet}
   - {who: "Cryptocurrency, for people in IT", page: Blockchain-Fundamentals-Hashes-Blocks-Nodes-Consensus-and-Forks}
   - {who: "Compliance and privacy law", page: GRC-Governance-Risk-and-Compliance-in-Plain-Terms-Laws-Frameworks-and-Attestations}
-- Guided-Path-Notes
+
+  - page: Start-Here
+    title: Start Here
+    audience: all
+    desc: Beginner on-ramp and mission stubs
+  - page: Linux-Basics-Mission
+    title: Linux Basics Mission
+    audience: all
+    desc: Layer 1 stub
+  - page: Network-Capture-Mission
+    title: Network Capture Mission
+    audience: all
+    desc: Layer 2 stub
+  - page: Web-Basics-Mission
+    title: Web Basics Mission
+    audience: all
+    desc: Layer 3 stub
+  - page: Guided-Path-Notes
+    title: Guided Path Notes
+    audience: all
+    desc: External path pointers
+  - page: Own-Lab-Mission
+    title: Own Lab Mission
+    audience: all
+    desc: Layer 5 stub
+  - page: Project-Mission
+    title: Project Mission
+    audience: all
+    desc: Layer 6 stub
