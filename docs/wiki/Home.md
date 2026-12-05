@@ -27,7 +27,7 @@ If you only read one page, read [Why ZTNA and not a VPN](Why-ZTNA-Not-a-VPN.md):
 
 ## Every page, by theme
 
-All 174 pages of this wiki, grouped the way [Contents](Contents.md) groups them, with one line on what each is for. Pages marked draft, est. steps or unbuilt say so in their own banner; [Contents](Contents.md) explains the markers.
+All 181 pages of this wiki, grouped the way [Contents](Contents.md) groups them, with one line on what each is for. Pages marked draft, est. steps or unbuilt say so in their own banner; [Contents](Contents.md) explains the markers.
 
 ### Start here, by kind of reader
 
@@ -121,6 +121,13 @@ All 174 pages of this wiki, grouped the way [Contents](Contents.md) groups them,
 35. [Static against dynamic: Hugo, WordPress and recon](Static-vs-Dynamic-Sites-Hugo-and-WordPress-and-Recon.md) (draft): A static and a dynamic site that look the same, how to tell them apart from outside with curl, page source and WhatWeb, what each leaks, and a career note on public work.
 36. [WordPress at scale: CDN, WAF, caching and CI](WordPress-at-Scale-CDN-WAF-and-CI.md): The path from one web server to a scaled design, with caches, a CDN, a WAF and a pipeline, for engineers who run web fleets.
 37. [Autoscaling and elasticity](Autoscaling-and-Elasticity-Scale-Out-Targets-Cooldowns-and-Cost-Caps.md) (draft): Horizontal and vertical scaling, target tracking, step and scheduled policies, cooldowns, flapping, stateless design, health checks, scale to zero, Kubernetes HPA, cost caps and a free local load test.
+38. [Start Here](Start-Here.md): On-ramp for readers who still need Linux, networking and web foundations before the existing cloud stages.
+39. [Linux Basics Mission](Linux-Basics-Mission.md): A short Layer 1 stub: practice commands, permissions and recovery on a system you control, then write up what you did.
+40. [Network Capture Mission](Network-Capture-Mission.md): A short Layer 2 stub: capture and annotate one DNS, TCP, TLS and HTTP path on traffic you generate.
+41. [Web Basics Mission](Web-Basics-Mission.md): A short Layer 3 stub: observe one HTTP request and response, including cookies, headers and status codes.
+42. [Guided Path Notes](Guided-Path-Notes.md): Pointers to free external beginner paths to complete before the advanced cloud stages.
+43. [Own Lab Mission](Own-Lab-Mission.md): A short Layer 5 stub: run a vulnerable app you control, document one finding, then tear the lab down.
+44. [Project Mission](Project-Mission.md): A short Layer 6 stub: turn one small idea into a working script and a sample report against systems you own.
 
 ### Security tools and threat modeling
 

@@ -29,7 +29,7 @@ file does not match the manifest. -->
 21. [Roadmap](Roadmap.md)
 - [Full list (21)](Contents.md#core-path-read-in-this-order)
 </details>
-<details><summary><b>Track 1: Foundations</b> (37)</summary>
+<details><summary><b>Track 1: Foundations</b> (44)</summary>
 
 <details><summary>OS and Linux, git and the terminal (12)</summary>
 
@@ -59,8 +59,13 @@ file does not match the manifest. -->
 - [LAMP and LEMP from zero](LAMP-and-LEMP-From-Zero.md) · [WordPress and PHP security, WAFs and static sites](WordPress-and-PHP-Security-WAF-and-Static-Sites.md) · [Static against dynamic: Hugo, WordPress and recon](Static-vs-Dynamic-Sites-Hugo-and-WordPress-and-Recon.md) (draft)
 - [WordPress at scale: CDN, WAF, caching and CI](WordPress-at-Scale-CDN-WAF-and-CI.md) · [Autoscaling and elasticity](Autoscaling-and-Elasticity-Scale-Out-Targets-Cooldowns-and-Cost-Caps.md) (draft)
 </details>
+<details><summary>Beginner mission stubs (7)</summary>
 
-- [Full list (37)](Contents.md#track-1-foundations)
+- [Start Here](Start-Here.md) · [Linux Basics Mission](Linux-Basics-Mission.md) · [Network Capture Mission](Network-Capture-Mission.md) · [Web Basics Mission](Web-Basics-Mission.md) · [Guided Path Notes](Guided-Path-Notes.md)
+- [Own Lab Mission](Own-Lab-Mission.md) · [Project Mission](Project-Mission.md)
+</details>
+
+- [Full list (44)](Contents.md#track-1-foundations)
 </details>
 <details><summary><b>Security tools and threat modeling</b> (8)</summary>
 

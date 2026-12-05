@@ -6,10 +6,7 @@ page does not match the manifest. -->
 
 > Unfamiliar word or acronym? The [Glossary](Glossary.md) defines it.
 
-> **Companion reference library:** When a page mentions a tool or technique and you want a broader catalog or quick cheatsheet, see the [Book of Secret Knowledge](https://github.com/Sullentech85/Sullen-the-book-of-secret-knowledge).
-
-
-Every page of this wiki appears here once (174 pages), grouped by theme, with a line on what it is for and who it is for. If you do not know where to begin, take the numbered core path; [Reading order](Reading-Order.md) has the same pages with time estimates and checkpoints, and [Start here if you are new](Start-Here-If-You-Are-New.md) is the gentlest first page.
+Every page of this wiki appears here once (181 pages), grouped by theme, with a line on what it is for and who it is for. If you do not know where to begin, take the numbered core path; [Reading order](Reading-Order.md) has the same pages with time estimates and checkpoints, and [Start here if you are new](Start-Here-If-You-Are-New.md) is the gentlest first page.
 
 Some pages carry a status marker, copied from the page's own banner:
 
@@ -23,7 +20,7 @@ A page with no marker has no such banner. It may still say what was and was not 
 
 - [Start here](#start-here) (5)
 - [Core path: read in this order](#core-path-read-in-this-order) (21)
-- [Track 1: Foundations](#track-1-foundations) (37)
+- [Track 1: Foundations](#track-1-foundations) (44)
 - [Security tools and threat modeling](#security-tools-and-threat-modeling) (8)
 - [Track 2: Defend and detect](#track-2-defend-and-detect) (38)
 - [Track 3: Privacy, anonymity and cryptocurrency](#track-3-privacy-anonymity-and-cryptocurrency) (20)
@@ -108,6 +105,13 @@ A page with no marker has no such banner. It may still say what was and was not 
 | 35 | [Static against dynamic: Hugo, WordPress and recon](Static-vs-Dynamic-Sites-Hugo-and-WordPress-and-Recon.md) | A static and a dynamic site that look the same, how to tell them apart from outside with curl, page source and WhatWeb, what each leaks, and a career note on public work. | learner | draft |
 | 36 | [WordPress at scale: CDN, WAF, caching and CI](WordPress-at-Scale-CDN-WAF-and-CI.md) | The path from one web server to a scaled design, with caches, a CDN, a WAF and a pipeline, for engineers who run web fleets. | engineer |  |
 | 37 | [Autoscaling and elasticity](Autoscaling-and-Elasticity-Scale-Out-Targets-Cooldowns-and-Cost-Caps.md) | Horizontal and vertical scaling, target tracking, step and scheduled policies, cooldowns, flapping, stateless design, health checks, scale to zero, Kubernetes HPA, cost caps and a free local load test. | learner | draft |
+| 38 | [Start Here](Start-Here.md) | On-ramp for readers who still need Linux, networking and web foundations before the existing cloud stages. | newcomer |  |
+| 39 | [Linux Basics Mission](Linux-Basics-Mission.md) | A short Layer 1 stub: practice commands, permissions and recovery on a system you control, then write up what you did. | newcomer |  |
+| 40 | [Network Capture Mission](Network-Capture-Mission.md) | A short Layer 2 stub: capture and annotate one DNS, TCP, TLS and HTTP path on traffic you generate. | newcomer |  |
+| 41 | [Web Basics Mission](Web-Basics-Mission.md) | A short Layer 3 stub: observe one HTTP request and response, including cookies, headers and status codes. | newcomer |  |
+| 42 | [Guided Path Notes](Guided-Path-Notes.md) | Pointers to free external beginner paths to complete before the advanced cloud stages. | newcomer |  |
+| 43 | [Own Lab Mission](Own-Lab-Mission.md) | A short Layer 5 stub: run a vulnerable app you control, document one finding, then tear the lab down. | newcomer |  |
+| 44 | [Project Mission](Project-Mission.md) | A short Layer 6 stub: turn one small idea into a working script and a sample report against systems you own. | newcomer |  |
 
 ## Security tools and threat modeling
 
