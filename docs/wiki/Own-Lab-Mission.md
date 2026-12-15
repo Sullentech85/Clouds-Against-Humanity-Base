@@ -10,11 +10,11 @@ Previous: [Guided Path Notes](Guided-Path-Notes.md) / Next: [Project Mission](Pr
 Deploy a deliberately vulnerable application you control, find one issue, document it, then destroy the environment.
 
 ## Prerequisites
+- Linux Basics and Network Capture completed or equivalent
+- Container runtime available
 
 ## Tools
 See the companion Book of Secret Knowledge for lab and container tools.
-- Linux Basics and Network Capture completed or equivalent
-- Container runtime available
 
 ## Steps
 1. Deploy OWASP Juice Shop (or equivalent) in a container on a host you own. PortSwigger Web Security Academy has free labs if you prefer a hosted option.
