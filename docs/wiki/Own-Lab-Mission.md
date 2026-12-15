@@ -17,7 +17,7 @@ See the companion Book of Secret Knowledge for lab and container tools.
 - Container runtime available
 
 ## Steps
-1. Deploy a lab (e.g. OWASP Juice Shop (or equivalent) via PortSwigger or a local container) on a host you own.
+1. Deploy OWASP Juice Shop (or equivalent) in a container on a host you own. PortSwigger Web Security Academy has free labs if you prefer a hosted option.
 2. Find one issue using browser tools or a proxy.
 3. Document the finding.
 4. Tear the environment down completely.
