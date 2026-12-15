@@ -10,11 +10,11 @@ Previous: [Own Lab Mission](Own-Lab-Mission.md)
 Turn a one-liner or function into a small working script and sample report against systems you own.
 
 ## Prerequisites
+- Comfort with the command line
+- A system you control
 
 ## Tools
 See the companion Book of Secret Knowledge for one-liners and scripting examples.
-- Comfort with the command line
-- A system you control
 
 ## Steps
 1. Choose one small automation idea.
