@@ -53,3 +53,10 @@ Related pages:
 - [Guided Path Notes](Guided-Path-Notes.md)
 - [Own Lab Mission](Own-Lab-Mission.md)
 <!-- END GENERATED PAGE NAV bottom -->
+
+## What to do first
+1. Complete the Linux Basics Mission.
+2. Complete the Network Capture Mission.
+3. Move to Web Basics, then Own Lab, then Project.
+Each mission points back to the companion Book for tools.
+
