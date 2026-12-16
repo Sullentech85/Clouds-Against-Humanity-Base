@@ -42,3 +42,7 @@ Related pages:
 - [Own Lab Mission](Own-Lab-Mission.md)
 - [Project Mission](Project-Mission.md)
 <!-- END GENERATED PAGE NAV bottom -->
+
+## Simple path (text)
+Client → DNS → TCP handshake → TLS → HTTP request/response → Client.
+Label each hop in your capture.
