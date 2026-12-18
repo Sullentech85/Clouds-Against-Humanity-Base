@@ -1,4 +1,4 @@
-# Project Mission (Stub)
+# Project Mission
 
 <!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
 [Home](Home.md) > [Track 1: Foundations](Contents.md#track-1-foundations) > Project Mission
@@ -7,14 +7,16 @@ Previous: [Own Lab Mission](Own-Lab-Mission.md)
 <!-- END GENERATED PAGE NAV top -->
 
 ## Goal
-Turn a one-liner or function from the Book into a small working script and sample report against systems you own.
+Turn a one-liner or function into a small working script and sample report against systems you own.
 
-## Examples
-- Log parser that outputs a short summary
-- Port-check report generator
-- Simple health-check script
+## Prerequisites
+- Comfort with the command line
+- A system you control
 
-## Mission
+## Tools
+See the companion Book of Secret Knowledge for one-liners and scripting examples.
+
+## Steps
 1. Choose one small automation idea.
 2. Write a working script.
 3. Run it against a system you control.
@@ -22,6 +24,9 @@ Turn a one-liner or function from the Book into a small working script and sampl
 
 ## Deliverable
 Script + short write-up.
+
+## Safety
+Test only against systems you own.
 
 <!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
 Where you are: [Home](Home.md) > [Track 1: Foundations](Contents.md#track-1-foundations) > Project Mission

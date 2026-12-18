@@ -1,4 +1,4 @@
-# Own Lab Mission (Stub)
+# Own Lab Mission
 
 <!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
 [Home](Home.md) > [Track 1: Foundations](Contents.md#track-1-foundations) > Own Lab Mission
@@ -7,19 +7,26 @@ Previous: [Guided Path Notes](Guided-Path-Notes.md) / Next: [Project Mission](Pr
 <!-- END GENERATED PAGE NAV top -->
 
 ## Goal
-Run a deliberately vulnerable application you control, find one issue, document it, then destroy the environment.
+Deploy a deliberately vulnerable application you control, find one issue, document it, then destroy the environment.
 
-## Example
-Juice Shop (or equivalent) via Docker/Portainer on a host you own.
+## Prerequisites
+- Linux Basics and Network Capture completed or equivalent
+- Container runtime available
 
-## Mission
-1. Deploy the lab on a private path or local machine.
-2. Use browser tools or Burp to find one vulnerability.
-3. Document the finding and steps.
-4. Tear the environment down.
+## Tools
+See the companion Book of Secret Knowledge for lab and container tools.
+
+## Steps
+1. Deploy OWASP Juice Shop (or equivalent) in a container on a host you own. PortSwigger Web Security Academy has free labs if you prefer a hosted option.
+2. Find one issue using browser tools or a proxy.
+3. Document the finding.
+4. Tear the environment down completely.
 
 ## Deliverable
 Short lab report + proof of teardown.
+
+## Safety
+Run only on systems you own. Do not expose the lab to the internet.
 
 <!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
 Where you are: [Home](Home.md) > [Track 1: Foundations](Contents.md#track-1-foundations) > Own Lab Mission

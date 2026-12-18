@@ -1,4 +1,4 @@
-# Web Basics Mission (Stub)
+# Web Basics Mission
 
 <!-- BEGIN GENERATED PAGE NAV top: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
 [Home](Home.md) > [Track 1: Foundations](Contents.md#track-1-foundations) > Web Basics Mission
@@ -7,20 +7,26 @@ Previous: [Network Capture Mission](Network-Capture-Mission.md) / Next: [Guided 
 <!-- END GENERATED PAGE NAV top -->
 
 ## Goal
-Bridge from “I can reach a host” to understanding HTTP, sessions, and cookies.
+Map one full HTTP request/response cycle using browser tools.
+
+## Prerequisites
+- Comfort with a browser
+- Linux Basics or equivalent
+
+## Steps
+1. Open developer tools on a site you control or a public lab.
+2. Generate one request and observe the cycle.
+3. Identify cookies, important headers, and status codes.
+4. Write a short mapping note.
 
 ## Tools
-See the Book of Secret Knowledge (Layer 3) for browser developer tools and web-related entries.  
-PortSwigger Web Security Academy is a strong free external companion.
-
-## Mission
-1. Open browser developer tools on a site you control or a public lab.
-2. Observe one full request/response cycle.
-3. Identify cookies, headers, and status codes.
-4. Write a short note mapping what you saw.
+See the companion Book (Layer 3).
 
 ## Deliverable
 Markdown notes or annotated screenshots.
+
+## Safety
+Use only sites you control or public educational labs.
 
 <!-- BEGIN GENERATED PAGE NAV bottom: rewritten from docs/wiki/_nav.yaml by scripts/gen_wiki_nav.py; edit the manifest, not this block -->
 Where you are: [Home](Home.md) > [Track 1: Foundations](Contents.md#track-1-foundations) > Web Basics Mission
